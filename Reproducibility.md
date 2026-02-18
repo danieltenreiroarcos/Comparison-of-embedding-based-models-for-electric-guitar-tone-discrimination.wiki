@@ -1,5 +1,3 @@
-# Reproducibility
-
 To reproduce the full pipeline:
 
 ## Baseline
