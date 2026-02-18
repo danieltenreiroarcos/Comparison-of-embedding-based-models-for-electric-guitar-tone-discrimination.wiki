@@ -18,7 +18,7 @@ The evaluation is formulated as a similarity-based retrieval task.
 - [Project Structure](Project-Structure)
 - [MERT Experiments](MERT)
 - [PANNs Experiments](PANNs)
-- [Evaluation Methodology](Evaluation Methodology)
+- [Evaluation Methodology](Evaluation-Methodology)
 - [Reproducibility](Reproducibility)
 
 ---
