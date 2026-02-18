@@ -1,5 +1,3 @@
-# Evaluation Methodology
-
 ## Task Formulation
 
 The task is framed as similarity-based retrieval.
