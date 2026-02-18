@@ -1,5 +1,3 @@
-# MERT Experiments
-
 ## 1. Baseline
 
 Notebook:
