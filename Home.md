@@ -12,6 +12,17 @@ The evaluation is formulated as a similarity-based retrieval task.
 
 ---
 
+# 📑 Table of Contents
+
+- [Dataset](Dataset)
+- [Project Structure](Project-Structure)
+- [MERT Experiments](MERT)
+- [PANNs Experiments](PANNs)
+- [Evaluation Methodology](Evaluation Methodology)
+- [Reproducibility](Reproducibility)
+
+---
+
 ## Models Evaluated
 
 - **MERT** (MERT-v1-330M)
