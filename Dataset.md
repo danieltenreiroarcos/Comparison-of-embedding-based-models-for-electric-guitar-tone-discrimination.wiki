@@ -1,5 +1,3 @@
-# Dataset
-
 ## Dataset used: EGFxSet (Electric Guitar Effects dataset)
 
 This project uses **EGFxSet**, a dataset of electric guitar recordings captured with **real hardware effects**, designed for MIR tasks involving guitar tone/effects.
