@@ -1,5 +1,3 @@
-# Project Structure
-
 The repository is organized into two main experimental blocks:
 
 ---
