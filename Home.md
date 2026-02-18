@@ -14,12 +14,13 @@ The evaluation is formulated as a similarity-based retrieval task.
 
 # 📑 Table of Contents
 
-- [Dataset](Dataset)
-- [Project Structure](Project-Structure)
-- [MERT Experiments](MERT)
-- [PANNs Experiments](PANNs)
-- [Evaluation Methodology](Evaluation-Methodology)
-- [Reproducibility](Reproducibility)
+- [1. Dataset](Dataset)
+- [2. Project Structure](Project-Structure)
+- [3. Experiments](#experiments)
+   - [3.1 MERT Experiments](MERT)
+   - [3.2 PANNs Experiments](PANNs)
+- [4. Evaluation Methodology](Evaluation-Methodology)
+- [5. Reproducibility](Reproducibility)
 
 ---
 
